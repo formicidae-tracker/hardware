@@ -11114,7 +11114,7 @@
 				)
 			)
 		)
-		(property "Value" "TPS26620DRC"
+		(property "Value" "TPS26621DRC"
 			(at 7.62 16.764 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11204,7 +11204,7 @@
 				)
 			)
 		)
-		(property "Value" "TPS26620DRC"
+		(property "Value" "TPS26625DRC"
 			(at 7.62 16.764 0)
 			(show_name no)
 			(do_not_autoplace no)
